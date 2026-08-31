@@ -72,6 +72,7 @@ body {
         }
 
         > :first-child {
+            isolation: isolate;
             padding-block: var(--file-margins-block);
             padding-inline: max(
                 var(--file-margins-inline),
